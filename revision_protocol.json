@@ -1,0 +1,87 @@
+{
+  "version": 8,
+  "date": "2026-10-28",
+  "target_journal": "Cluster Computing",
+  "previous_study": "cluster_20261027_v7",
+  "validation_seeds": [
+    24,
+    25
+  ],
+  "final_seeds": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+  ],
+  "datasets": [
+    "cifar",
+    "wisdm",
+    "ucihar"
+  ],
+  "primary_estimand": "Final test macro F1 at 120 planned communication windows, paired by seed",
+  "primary_comparisons": [
+    "nocoverage",
+    "fedcbs_acg_qr",
+    "fedacg_qr"
+  ],
+  "holm_families": "Nine clean macro F1 contrasts across three datasets. Nine attacked contrasts in a separate family.",
+  "coverage_metric": "Nonzero true-positive fraction is descriptive. Minimum class F1, all class F1 values and balanced accuracy accompany macro F1.",
+  "secondary_work_thresholds_examples": {
+    "cifar": [
+      250000,
+      400000
+    ],
+    "wisdm": [
+      50000,
+      100000
+    ],
+    "ucihar": [
+      30000,
+      50000
+    ]
+  },
+  "work_threshold_rule": "First recorded checkpoint at or above a threshold, with exact achieved work and overshoot reported. Missing crossings are right censored. No test-based threshold selection.",
+  "budget_interpretation": "Shared ceilings define the primary system comparison. Cumulative examples, minibatches and modelled energy quantify unequal realised work.",
+  "test_history": "CIFAR and WISDM primary test populations were inspected in the preceding study. UCI HAR is a separate benchmark with its official test subjects held aside during v8 development and tuning.",
+  "controller_changes": [
+    "Deadline-feasible attempt probability",
+    "Bounded feasibility recovery after ordinary prefixes fail",
+    "Actual protected telemetry includes twelve float32 observed link rates"
+  ],
+  "baseline_protocol": "FedCBS ACG, FedACG, the coverage ablation and the proposed method use the same lookahead backbone, codec, admission predictor, dynamic assignment and QR aggregation. Their sampling rules differ. FedCBS CE is a further adaptation retaining ordinary local cross entropy.",
+  "aggregation_controls": "Median, trimmed mean and Krum replace the aggregation operator on the proposed synchronous backbone, with the same controller settings.",
+  "publication_gate": [
+    "All manifest cases complete without failure",
+    "Frozen source and data identities match",
+    "Event and confusion audits pass",
+    "Fresh checkpoint evaluation matches",
+    "Clean archive extraction regenerates all figures, tables and PDFs",
+    "Every final PDF page is visually checked"
+  ],
+  "secondary_work_comparisons": [
+    "nocoverage",
+    "fedcbs_acg_qr",
+    "fedacg_qr",
+    "coverage_fixed_off"
+  ],
+  "workload_fixed_control": "The coverage_fixed_off series is the fixed learning rate beta zero coverage factorial ablation. Its optimizer, learning rate and system settings match the proposed method.",
+  "validation_search_history": {
+    "initial_case_count": 144,
+    "expanded_case_count": 168,
+    "reason": "No initial WISDM coverage setting met the unchanged minimum class F1 0.05 in both validation seeds. Expanded only WISDM coverage coefficients on validation data before any current final test evaluation.",
+    "added_coefficients": [
+      0.125,
+      0.2,
+      0.375,
+      0.75,
+      1.5,
+      2.0
+    ]
+  }
+}

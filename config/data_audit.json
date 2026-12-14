@@ -1,0 +1,340 @@
+{
+  "cifar": {
+    "train_pool": 50000,
+    "official_test": 10000,
+    "classes": 10,
+    "source_md5_verified": true
+  },
+  "wisdm": {
+    "raw_file": "WISDM_ar_v1.1_raw.txt",
+    "raw_sha256": "9aba4b1eaece56ab6d9187b16fc010c176e464750a4ec44c9d833514ecc1fa2e",
+    "valid_rows": 1073630,
+    "invalid_rows": 11734,
+    "nonpositive_timestamp_rows": 12845,
+    "timestamp_period_raw_units": 49988000.0,
+    "gap_threshold_raw_units": 149964000.0,
+    "windows": 16046,
+    "classes": [
+      "Downstairs",
+      "Jogging",
+      "Sitting",
+      "Standing",
+      "Upstairs",
+      "Walking"
+    ],
+    "subjects": 36,
+    "subject_split_attempt": 0,
+    "split_subjects": {
+      "train": [
+        32,
+        34,
+        31,
+        29,
+        12,
+        35,
+        22,
+        13,
+        2,
+        28,
+        1,
+        21,
+        16,
+        11,
+        6,
+        5,
+        20,
+        33,
+        10,
+        30,
+        14,
+        18
+      ],
+      "validation": [
+        27,
+        9,
+        19,
+        36,
+        8,
+        25,
+        7
+      ],
+      "test": [
+        24,
+        17,
+        23,
+        3,
+        4,
+        26,
+        15
+      ]
+    },
+    "split_counts": {
+      "train": {
+        "windows": 10199,
+        "classes": [
+          1073,
+          2351,
+          288,
+          454,
+          1332,
+          4701
+        ]
+      },
+      "validation": {
+        "windows": 3231,
+        "classes": [
+          254,
+          867,
+          87,
+          173,
+          327,
+          1523
+        ]
+      },
+      "test": {
+        "windows": 2616,
+        "classes": [
+          322,
+          638,
+          20,
+          30,
+          389,
+          1217
+        ]
+      }
+    },
+    "mean": [
+      0.32714900374412537,
+      8.428208351135254,
+      0.5381665229797363
+    ],
+    "std": [
+      5.868911266326904,
+      5.744275093078613,
+      4.332009792327881
+    ],
+    "minimum_virtual_client_training_windows": 15,
+    "minimum_choice_basis": "600*20 exceeds 10199 available windows; 600*15 is feasible without duplication"
+  },
+  "prepared_sha256": {
+    "cifar_x.npy": "4b4e4f676f4daa9e407a8056b015b65f9888da988686830b36337c850a82b604",
+    "cifar_y.npy": "d13128de212014e257f241a6f6ea7d97f157e02c814dc70456d692fd18a85d32",
+    "wisdm_ends.npy": "0bec03565f130722514bc7308e9d17ea74381f5a33f8011ec5d920d67566b1bc",
+    "wisdm_starts.npy": "0ab955183ddc2fee8c4ed48c031acbe5d3e02e3598971331e8a00dd644134962",
+    "wisdm_subjects.npy": "6ed47287b69302ee6923e189a43c61fc5c2d17951a2a3c7f35e10fa1b469737f",
+    "wisdm_x.npy": "1f7a38a736e49002a2936e83c603faca280d43b02959b617de5e7d9cca8b0acd",
+    "wisdm_y.npy": "4f2243af3edbd63c88e1cc3d8380ebb587114ee35ba3ed32087cc45008756c99",
+    "ucihar_x.npy": "e55191f1add05ba760538f98348cd2bebfd8c2b49e1cc02876005406d7945db4",
+    "ucihar_y.npy": "f7db9fc02c8d4389f9e995ee3988ee17c1cfc7b158164d6b623866195c505c84",
+    "ucihar_subjects.npy": "1c25c3366372fc6a2a4b5632186b344e750b4854b50f5d2db0dc412ee597c1c3"
+  },
+  "split_manifest_sha256": {
+    "cifar_split_0.json": "6c46fda10bb765406553686d3780400c5da1a06b36368e3b86d366490e6ee99c",
+    "cifar_split_0_alpha0p1.json": "3e423aa581b894b7182620cf93082bbbe6c0c1ef1db55d4310c93f6e36bbfede",
+    "cifar_split_0_alpha1p0.json": "4952ec80c4c5622009ba8fd0f34cdac3abdef645ac05a9e3c16afa46a7fd7330",
+    "cifar_split_1.json": "0749d69a0a1720b35965099086dca926f8a4ca9541f68064ec466945febfd0ee",
+    "cifar_split_1_alpha0p1.json": "a9fbdbe18130424ec9d6ad4e998da47a8b39afa8d65835e0cf5bb7daded146d9",
+    "cifar_split_1_alpha1p0.json": "42393be1842568688315a7f66d63192b81953db2c987b9a68f95285a284bbee2",
+    "cifar_split_2.json": "1338e5d1e21faf2fec959f50b5691b11ffbc1ec0b16f5b61a90c77f8f4a2a198",
+    "cifar_split_2_alpha0p1.json": "6975709e13697150e479796754e79dc44c255ae55bfd52852d407cebec601901",
+    "cifar_split_2_alpha1p0.json": "5f3b8a5e4e29fee479886d5dcf5b865bfa76594825249534439771a2f3a74361",
+    "cifar_split_3.json": "8cefd87097fb9edb5477b22e51ef95a8c5ca45fb4b222ed26c3613ca10f1cf6d",
+    "cifar_split_3_alpha0p1.json": "0e998c8c0fb67aab5d7ac4885e39be8326f5f7d4a8f5505196848633bc8efb4b",
+    "cifar_split_3_alpha1p0.json": "66bee811513060119c09af2e599adaaa2658e12298f10e19af8f76248896da84",
+    "cifar_split_4.json": "be56968bef37432dbdb263f3ca138ef5e945f0e8a69488b96057855d28df0c3f",
+    "cifar_split_4_alpha0p1.json": "2a8b360a2c437bfa3e45c36e35d317c421ba79ac4a9823e2c70fd33b0a56cb97",
+    "cifar_split_4_alpha1p0.json": "f37deeaf20368515eae4ec68a74fb629549a391a229406b0f7da1cb63b07716e",
+    "cifar_split_5.json": "3bc74cc05d56f8c3fd0366cf0536e52d0988f835e9ab579300e99e60d6aec811",
+    "cifar_split_5_alpha0p1.json": "26e5fbf97b7f262cce00f2d4bafd9a00cbb681368e497a7f04db056b98409c27",
+    "cifar_split_5_alpha1p0.json": "2f72352a97ba5e9e6fcd04b06b5fa392731027570593f10b9941823b9052aa8e",
+    "cifar_split_6.json": "99e3451400a75cc87f611ba5ed1d69891e6e7b28b3ab4aec621ba0ec92e706d6",
+    "cifar_split_6_alpha0p1.json": "a08650a721f0e989b0fc950640ad2efc441e481b76348ec887f0b571b40c9b68",
+    "cifar_split_6_alpha1p0.json": "34776bf180976bc2e45b8d3d630576a6cfeedb3398569a0ad9481a52415258f7",
+    "cifar_split_7.json": "d2c328ec8035b03a991b68aefdf3f54aecad33857bf28ab53430faae4919e2df",
+    "cifar_split_7_alpha0p1.json": "5f31640c9c97dc45f42b3e2fa92ed91dfbbc62be0dea9e04223eab6f4b40c5c6",
+    "cifar_split_7_alpha1p0.json": "3ff643e8f250b9c898a2c35d16049260753a25d3343052ba9875597256837c4f",
+    "cifar_split_8.json": "e8f61761846cb3e7844ef27ffdc4adef66153859153946d142710adf4ccb92c0",
+    "cifar_split_8_alpha0p1.json": "ef0d9210db81d58e18ac63301abba6aabb587d6c1cbdedc97bbd8ef0d0ec0124",
+    "cifar_split_8_alpha1p0.json": "360f1f2a600a80424d471c9a54561c936861f2bb375b83cc762d818ecaf7490a",
+    "cifar_split_9.json": "7ace2f9eaef8f478472c0f19c1f2199793b112706f8fe3d93c07e254d434a89e",
+    "cifar_split_9_alpha0p1.json": "b5a45e933fb2ee3f4028db59172ee72f9a892fcf1dae50ebddc0c603a15bd1a3",
+    "cifar_split_9_alpha1p0.json": "c3f0f1a5cf3fa063f2c1b92c8102459dfc17be2c24a82aacc84191fd2787a721",
+    "wisdm_split_0.json": "42bee7e3e3966e063b15c7b80d6d980b8dcb88fc64cd525e0be38877852e8475",
+    "wisdm_split_0_alpha0p1.json": "b0363de6ade046a80ba2e6348c7d73d6beee2873efe0d3b6362404356049c65c",
+    "wisdm_split_0_alpha1p0.json": "cab084436b5df41d1c744324db9a3fc4c64a2cbe605fa707376e34e1520f068d",
+    "wisdm_split_1.json": "a49e2025a2f2dc8875b11eec032f2e5172abd1ecfdc9a73283358a4d9363a04a",
+    "wisdm_split_1_alpha0p1.json": "45ecbb2e4dcb39428b65e71a31cd2240f0053b7d64b70ffab10f5c25eeaece19",
+    "wisdm_split_1_alpha1p0.json": "d3c02eb02dcbfecb9f6de3e04d383682b19a42767dc729ad4d4f8955563e82b1",
+    "wisdm_split_2.json": "59f1409a3f0b68d65f59efdc64791d4ac6be099c4c9b475b5b1f870dd5f363be",
+    "wisdm_split_2_alpha0p1.json": "8411a2bc9ff447b12bc668336677081ff0c20453f4bd29f7ee70a3f81c503d72",
+    "wisdm_split_2_alpha1p0.json": "9c9ee86aa40a35188de26ed4ef63deecf637d053b33b232ca56e3917e9608931",
+    "wisdm_split_3.json": "ceb079b3d6e4713f7ea055b11b6451f2c306467e755a2387c458ac4d7bb17dcb",
+    "wisdm_split_3_alpha0p1.json": "09ed74bfad5b7760b73ee651895cf9f35bbf0e4480c2aa18683509a91ad6cc56",
+    "wisdm_split_3_alpha1p0.json": "880b6d5023dde1f02f31180b99875a4c0e1c27ac36e4717a7c1c1b693452d74d",
+    "wisdm_split_4.json": "288e5de667093ae6abe902cf7feb04c83a88c48800a6fa1ef83758c1bacd7c8f",
+    "wisdm_split_4_alpha0p1.json": "6418b44be350cf5a777ea2cd33a6f3d82c97f4b3fd90797c1fef632930f773a0",
+    "wisdm_split_4_alpha1p0.json": "47dbadcb58df5dc22cf7951d34b11ac504ed048fcbe12b7b82832a8ae0e7430d",
+    "wisdm_split_5.json": "3ac5a3185a6a5f5f468239e78b302129b6a58664b96e4a5085a6533c10647e7b",
+    "wisdm_split_5_alpha0p1.json": "c76b75b7cf043b963ea740714fab9bfc780265f29bd954c716d50c34639a4145",
+    "wisdm_split_5_alpha1p0.json": "1c594abab1b6a92c54f395ba07b82b53f20ec778df9f963bd7dff83640900e17",
+    "wisdm_split_6.json": "122d166ee236a3e5ed04b564fac6c09608bceee77ba338c4bcbb9ba1e2f2dd60",
+    "wisdm_split_6_alpha0p1.json": "862ba188005161acb3cafb22ad4c18fe96b2f768a11c108dc5abb5288158e0ad",
+    "wisdm_split_6_alpha1p0.json": "7caf9da81954bf8acf34b9dd1bf95fc620314835c5616abccd12a5a75c945398",
+    "wisdm_split_7.json": "739377ce5e5898923b07e12d640370a44e6b0ac1aba7ba3a1c531fdba0c3dd77",
+    "wisdm_split_7_alpha0p1.json": "4ef5957a29853d679b80b2ea2f7800708a61359813ed9dab80643dda0a14746b",
+    "wisdm_split_7_alpha1p0.json": "a8be5e852e9f46e804366a8b98df082f011d40b52a777c65f83fb024d235c917",
+    "wisdm_split_8.json": "08d715340c8e52f2f8cf173acd1f9631c2fe11a27d896f47eac2ee27b77a595e",
+    "wisdm_split_8_alpha0p1.json": "da73e8b58638e75fc8308b8b9fdec4ce01c7382915b31d107260e4e84dd654f0",
+    "wisdm_split_8_alpha1p0.json": "652bfe39f0a3c7c0d77872886af861fe557d0ed32d4842b28fba2652bc40f99f",
+    "wisdm_split_9.json": "578ccfa3d42701af701493543f42245522fb51fda6ff884d5ae870e93d206222",
+    "wisdm_split_9_alpha0p1.json": "7b978cbab59abe086fa7bd92a031718305ddadcf8d65e03ac1421a8bbb4093ba",
+    "wisdm_split_9_alpha1p0.json": "80bd17495e8f7fe09eb61b595310a76c7c4c7e58d74ce4122c069aca0e03d360"
+  },
+  "ucihar": {
+    "source_url": "https://archive.ics.uci.edu/static/public/240/human+activity+recognition+using+smartphones.zip",
+    "doi": "10.24432/C54S4K",
+    "archive_sha256": "c00b803081a5c797cd5e4b83700a9810b38d53d9d84e01917e090e1fdbc81031",
+    "windows": 10299,
+    "channels": 3,
+    "window_length": 128,
+    "channel_names": [
+      "total_acc_x",
+      "total_acc_y",
+      "total_acc_z"
+    ],
+    "classes": [
+      "Walking",
+      "Upstairs",
+      "Downstairs",
+      "Sitting",
+      "Standing",
+      "Lying"
+    ],
+    "subjects": 30,
+    "split_subjects": {
+      "train": [
+        1,
+        5,
+        6,
+        7,
+        8,
+        11,
+        14,
+        16,
+        17,
+        19,
+        21,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "validation": [
+        3,
+        15,
+        22,
+        23,
+        25
+      ],
+      "test": [
+        2,
+        4,
+        9,
+        10,
+        12,
+        13,
+        18,
+        20,
+        24
+      ]
+    },
+    "mean": [
+      0.8036814990925185,
+      0.021642594832948274,
+      0.07680077223916552
+    ],
+    "std": [
+      0.4162079679048232,
+      0.38790816997751565,
+      0.36619308980758086
+    ],
+    "split_counts": {
+      "train": {
+        "windows": 5581,
+        "class_counts": [
+          935,
+          808,
+          747,
+          980,
+          1055,
+          1056
+        ]
+      },
+      "validation": {
+        "windows": 1771,
+        "class_counts": [
+          291,
+          265,
+          239,
+          306,
+          319,
+          351
+        ]
+      },
+      "test": {
+        "windows": 2947,
+        "class_counts": [
+          496,
+          471,
+          420,
+          491,
+          532,
+          537
+        ]
+      }
+    },
+    "test_access_policy": "Official test subjects retained. All v8 hyperparameters selected only on validation subjects before final evaluation.",
+    "virtual_clients": 600,
+    "minimum_training_windows": 5,
+    "prepared_sha256": {
+      "ucihar_x.npy": "e55191f1add05ba760538f98348cd2bebfd8c2b49e1cc02876005406d7945db4",
+      "ucihar_y.npy": "f7db9fc02c8d4389f9e995ee3988ee17c1cfc7b158164d6b623866195c505c84",
+      "ucihar_subjects.npy": "1c25c3366372fc6a2a4b5632186b344e750b4854b50f5d2db0dc412ee597c1c3"
+    },
+    "split_sha256": {
+      "ucihar_split_24.json": "77721be0501ebb27e32f211528bbd42f2bdb36a3dab8b9b93cff78a9f7eab713",
+      "ucihar_split_25.json": "894493a64e848b80cddce73d75b79c7bb7da7f990144b68e4d1aa67fe1db72c7",
+      "ucihar_split_40_alpha0p1.json": "65ee34f4c1032aa6e858a4034443ce0d14c733e4b5c831bfe910c059d2e980ab",
+      "ucihar_split_40.json": "819a342f485fb1c1e7a3c75e3aeebf659ca4181b941efd7bc50be659265fc45f",
+      "ucihar_split_40_alpha1p0.json": "bbd4e7e0f03aa7b62bc40e2bebbdfaf297dc175050e5edc78baa349537ffddfc",
+      "ucihar_split_41_alpha0p1.json": "14af3f037b9371deacc8daddb7cfa0131e8a6901233ce479ecd19e7b7ceb4511",
+      "ucihar_split_41.json": "ef0da4a31d21b9f895c6b8c9be9e8ddfc66cf1ea1d550a169896e1aab19bab9d",
+      "ucihar_split_41_alpha1p0.json": "746f4772711f015c76e75fd49044ca9fc5563098bf8f84242b2ecb32a91fb2c9",
+      "ucihar_split_42_alpha0p1.json": "6f6ccf7d42f61aa57a44c203c061f742432b7edf23be792abcee98df34aa0e4e",
+      "ucihar_split_42.json": "b355f72ad624b2263d863788479ec3929777992ccae6fc3377e384f762db8fb3",
+      "ucihar_split_42_alpha1p0.json": "9949dad342f15e83215f98d4953f65e87ba634d3f5ac0a845f8923e9bd832f06",
+      "ucihar_split_43_alpha0p1.json": "00d20e3db3bef7e948beeca212a63d607f7c6d6512ee4f9f4a9314401142b038",
+      "ucihar_split_43.json": "af535b0280b979aea666b5532be5b0d4cf47a0cd0c1fc36e5c218ed8b86cc288",
+      "ucihar_split_43_alpha1p0.json": "b0eb82582783aee6dd062230376be44bbbd0efc9098aa0850285d704c00d8b54",
+      "ucihar_split_44_alpha0p1.json": "d5fd3a0223d25acecec7275979e8d669be1eb3523595cfa4559ca84fcae02aee",
+      "ucihar_split_44.json": "c425cab4588a1eb44ad0e4dd252f15d1e49d3844443f7559433e556d02458007",
+      "ucihar_split_44_alpha1p0.json": "4a5be403cde4b5eef1ccb35b01adf958aff809b9b44031ac8c3f6a2715391a95",
+      "ucihar_split_45_alpha0p1.json": "bd293d64c65f6b869a7fdfb3684665b47a121d5c63d67d1bcb53350aaf2acf1c",
+      "ucihar_split_45.json": "3e451246ff3d3758610a0f928e01e01d7c943142702e2892f34c5b91796cc747",
+      "ucihar_split_45_alpha1p0.json": "9306af1030aa156c1de1522f085ab6fd9f54f3e3df46ec10b4cedb121ebdfafe",
+      "ucihar_split_46_alpha0p1.json": "37fc2ce8308e4b4f67b46b171b56f9d97f4270ad26735347fcac85928f43c545",
+      "ucihar_split_46.json": "a87d80e31011852009656fb308253e80316aac8dc31d0185ecf16f61483b5ec2",
+      "ucihar_split_46_alpha1p0.json": "7bbc82bfe0e46bfa5619a831d7d287190970eb3c50d32415fd2322a4ac73b3ce",
+      "ucihar_split_47_alpha0p1.json": "a47da61317c5da181e315f2119451f5dd7b9bb1849fe17737dc684ec3ec6c86d",
+      "ucihar_split_47.json": "2be4d8745e3d74e506d0cd052993235373493b6fa013cbf2efdd21a57cb70014",
+      "ucihar_split_47_alpha1p0.json": "354251f5faba7d3dbc86e110b55439a0bb2adb8b7ddc6c64b2ed9f39341636f1",
+      "ucihar_split_48_alpha0p1.json": "959300522f7c75ffd01944e944739023060d7540e199987f1659a57ebe8b8d34",
+      "ucihar_split_48.json": "fcf72c015f7e6f67f5dbdd12e45e5f51cbf866fd59790fbdca2db2464e283e71",
+      "ucihar_split_48_alpha1p0.json": "dd2355fbb7f2e3bbb53795739bb3cd8a9ca2127ce971450b3ef13f38fd055ef1",
+      "ucihar_split_49_alpha0p1.json": "44a1397986c922def1b73290c08a1d3b5aeb305335bb9182f52c63c043fb9e0d",
+      "ucihar_split_49.json": "4a73e91c28a1b82ab7e092975913054809381719fe7a18dc7189d23e9a061a5a",
+      "ucihar_split_49_alpha1p0.json": "6109c46fa2937a8fa12bbb72a66c46c83903abe9130f7522b8c3ebf0056f1959"
+    }
+  }
+}

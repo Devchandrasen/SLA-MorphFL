@@ -1,0 +1,18 @@
+{
+  "status": "preserved",
+  "files": {
+    "study.py": "6ab05852de694f723754167606570176ee17c21a6bc46460f24c049a3b46a054",
+    "learning.py": "2db64e615ef1ca8b5038f3ffbcc6c27e6ab6ada11b77c702b473a0777e37efe6",
+    "models.py": "8c0168fc87708be969d7cd9ea0d7339e376b0cc8e590141f401aeaf38775fea9",
+    "control.py": "8a14f868900fc61bb4e4184fda3e206a254d210537380d65e1de588bf39cce48",
+    "network.py": "5a0e46b8fe15919a13e39a985f0a8e0734fb2b8f925faf9bd7815603301bbc06",
+    "wire.py": "6a25cdd4482dad1493164678f82e882a361c64c612751f6e8da40e075efa2364",
+    "aggregate.py": "3499ace90090d0ceb43e4a187190544385e097dcbf6576d054589a4a2e915bb9",
+    "adaptive_async.py": "85478a733efe2f57ff526402ea0f9ee1ff99392c1f45f7b7e064a1b2d23877bb",
+    "prepare_data.py": "ff6636514064ff42c46bc087db03cecca3a2b6215fcc02065f2400d67c2bdff7",
+    "prepare_validation_splits.py": "05a20efba99db34db772186248d74b0cc207632e7d839fd6910b9d61c1da3d62",
+    "prepare_extension_splits.py": "68ea843d884ce9b04279d3c8b27fa4b47eaf2cd5627b579c1a572994ee616132",
+    "prepare_ucihar.py": "c2b9453251b8f7e8591e690e2b676c09e3345499059e1477560900d98372c6eb",
+    "sampling.py": "48bb3b736191a4a4ffa57e27e9eee754de808d89540d0ade4df9d60287828444"
+  }
+}

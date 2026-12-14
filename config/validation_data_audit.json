@@ -1,0 +1,14 @@
+{
+  "seeds": [
+    24,
+    25
+  ],
+  "primary_data_audit_sha256": "8e5a9b2e51c20f2875589382ec0f9f80edca4d824e5876599405629c528bbe86",
+  "split_sha256": {
+    "cifar_split_24.json": "0574bdaac06058d2d46e0011cd6e4519204928a433ed61589452ae78e2bf8f4e",
+    "wisdm_split_24.json": "332aaad3179bb6b6b8a6f092912482b0a52b0873cb9f3fa1ace99a4d8ea346ce",
+    "cifar_split_25.json": "212a64746d3c4387bb2c8439fcd870f489418842c5e4720f89a070607d9a9004",
+    "wisdm_split_25.json": "68745fdc1ea5ffc5ab197e46476c7957fbd66302c421b2a065255cc47754ac80"
+  },
+  "test_samples_evaluated": false
+}

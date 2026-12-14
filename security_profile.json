@@ -1,0 +1,1240 @@
+{
+  "platform": "Linux-5.14.0-427.13.1.el9_4.x86_64-x86_64-with-glibc2.34",
+  "cpu": "x86_64",
+  "python": "3.9.18 (main, Jan 24 2024, 00:00:00) \n[GCC 11.4.1 20231218 (Red Hat 11.4.1-3)]",
+  "cryptography": "36.0.1",
+  "algorithm": "AES-256-GCM",
+  "key_model": "independently preprovisioned random per-client keys; setup excluded",
+  "nonce": "client/round/(version,purpose) authenticated 96-bit counter",
+  "records": [
+    {
+      "payload_bytes": 0,
+      "wire_bytes": 28,
+      "overhead_bytes": 28,
+      "encrypt_median_s": 1.20335e-05,
+      "encrypt_p95_s": 1.24992e-05,
+      "decrypt_median_s": 1.13485e-05,
+      "decrypt_p95_s": 1.17811e-05,
+      "blocks": [
+        {
+          "block": 0,
+          "encrypt_mean_s": 1.2357350000000001e-05,
+          "decrypt_mean_s": 1.1600170000000002e-05,
+          "process_cpu_mean_s": 2.4053839999999996e-05
+        },
+        {
+          "block": 1,
+          "encrypt_mean_s": 1.2252370000000001e-05,
+          "decrypt_mean_s": 1.151063e-05,
+          "process_cpu_mean_s": 2.3840510000000004e-05
+        },
+        {
+          "block": 2,
+          "encrypt_mean_s": 1.2246590000000002e-05,
+          "decrypt_mean_s": 1.1476419999999997e-05,
+          "process_cpu_mean_s": 2.3811359999999998e-05
+        },
+        {
+          "block": 3,
+          "encrypt_mean_s": 1.2208840000000002e-05,
+          "decrypt_mean_s": 1.1438300000000002e-05,
+          "process_cpu_mean_s": 2.3736790000000002e-05
+        },
+        {
+          "block": 4,
+          "encrypt_mean_s": 1.1931050000000002e-05,
+          "decrypt_mean_s": 1.1427660000000003e-05,
+          "process_cpu_mean_s": 2.3440020000000004e-05
+        },
+        {
+          "block": 5,
+          "encrypt_mean_s": 1.2043439999999998e-05,
+          "decrypt_mean_s": 1.141854e-05,
+          "process_cpu_mean_s": 2.3541890000000002e-05
+        },
+        {
+          "block": 6,
+          "encrypt_mean_s": 1.2041300000000001e-05,
+          "decrypt_mean_s": 1.129675e-05,
+          "process_cpu_mean_s": 2.346683e-05
+        },
+        {
+          "block": 7,
+          "encrypt_mean_s": 1.2055859999999998e-05,
+          "decrypt_mean_s": 1.130912e-05,
+          "process_cpu_mean_s": 2.348398e-05
+        },
+        {
+          "block": 8,
+          "encrypt_mean_s": 1.1927600000000004e-05,
+          "decrypt_mean_s": 1.130433e-05,
+          "process_cpu_mean_s": 2.3354819999999997e-05
+        },
+        {
+          "block": 9,
+          "encrypt_mean_s": 1.1980910000000003e-05,
+          "decrypt_mean_s": 1.1251210000000002e-05,
+          "process_cpu_mean_s": 2.333489e-05
+        }
+      ],
+      "observations": 1000
+    },
+    {
+      "payload_bytes": 36,
+      "wire_bytes": 64,
+      "overhead_bytes": 28,
+      "encrypt_median_s": 1.2045e-05,
+      "encrypt_p95_s": 1.281105e-05,
+      "decrypt_median_s": 1.14135e-05,
+      "decrypt_p95_s": 1.209945e-05,
+      "blocks": [
+        {
+          "block": 0,
+          "encrypt_mean_s": 1.2052250000000001e-05,
+          "decrypt_mean_s": 1.143398e-05,
+          "process_cpu_mean_s": 2.359736e-05
+        },
+        {
+          "block": 1,
+          "encrypt_mean_s": 1.2065550000000002e-05,
+          "decrypt_mean_s": 1.1478180000000002e-05,
+          "process_cpu_mean_s": 2.363698e-05
+        },
+        {
+          "block": 2,
+          "encrypt_mean_s": 1.206954e-05,
+          "decrypt_mean_s": 1.148035e-05,
+          "process_cpu_mean_s": 2.3676360000000003e-05
+        },
+        {
+          "block": 3,
+          "encrypt_mean_s": 1.204035e-05,
+          "decrypt_mean_s": 1.1371399999999998e-05,
+          "process_cpu_mean_s": 2.3523999999999997e-05
+        },
+        {
+          "block": 4,
+          "encrypt_mean_s": 1.2042769999999999e-05,
+          "decrypt_mean_s": 1.1396359999999999e-05,
+          "process_cpu_mean_s": 2.3517519999999998e-05
+        },
+        {
+          "block": 5,
+          "encrypt_mean_s": 1.2710159999999998e-05,
+          "decrypt_mean_s": 1.1969299999999999e-05,
+          "process_cpu_mean_s": 2.476465e-05
+        },
+        {
+          "block": 6,
+          "encrypt_mean_s": 1.2677019999999999e-05,
+          "decrypt_mean_s": 1.203895e-05,
+          "process_cpu_mean_s": 2.486247e-05
+        },
+        {
+          "block": 7,
+          "encrypt_mean_s": 1.205987e-05,
+          "decrypt_mean_s": 1.141327e-05,
+          "process_cpu_mean_s": 2.3548820000000005e-05
+        },
+        {
+          "block": 8,
+          "encrypt_mean_s": 1.2042309999999999e-05,
+          "decrypt_mean_s": 1.136047e-05,
+          "process_cpu_mean_s": 2.3534019999999997e-05
+        },
+        {
+          "block": 9,
+          "encrypt_mean_s": 1.2059950000000001e-05,
+          "decrypt_mean_s": 1.140734e-05,
+          "process_cpu_mean_s": 2.3550030000000002e-05
+        }
+      ],
+      "observations": 1000
+    },
+    {
+      "payload_bytes": 64,
+      "wire_bytes": 92,
+      "overhead_bytes": 28,
+      "encrypt_median_s": 1.2101e-05,
+      "encrypt_p95_s": 1.313535e-05,
+      "decrypt_median_s": 1.14665e-05,
+      "decrypt_p95_s": 1.251445e-05,
+      "blocks": [
+        {
+          "block": 0,
+          "encrypt_mean_s": 1.2003310000000001e-05,
+          "decrypt_mean_s": 1.1386860000000002e-05,
+          "process_cpu_mean_s": 2.3506719999999998e-05
+        },
+        {
+          "block": 1,
+          "encrypt_mean_s": 1.202479e-05,
+          "decrypt_mean_s": 1.1395740000000001e-05,
+          "process_cpu_mean_s": 2.350134e-05
+        },
+        {
+          "block": 2,
+          "encrypt_mean_s": 1.203654e-05,
+          "decrypt_mean_s": 1.1480609999999999e-05,
+          "process_cpu_mean_s": 2.362614e-05
+        },
+        {
+          "block": 3,
+          "encrypt_mean_s": 1.2065609999999996e-05,
+          "decrypt_mean_s": 1.1447799999999999e-05,
+          "process_cpu_mean_s": 2.3648419999999997e-05
+        },
+        {
+          "block": 4,
+          "encrypt_mean_s": 1.2183559999999999e-05,
+          "decrypt_mean_s": 1.139304e-05,
+          "process_cpu_mean_s": 2.3577269999999997e-05
+        },
+        {
+          "block": 5,
+          "encrypt_mean_s": 1.2065520000000001e-05,
+          "decrypt_mean_s": 1.1480430000000001e-05,
+          "process_cpu_mean_s": 2.3628040000000004e-05
+        },
+        {
+          "block": 6,
+          "encrypt_mean_s": 1.2519719999999996e-05,
+          "decrypt_mean_s": 1.207154e-05,
+          "process_cpu_mean_s": 2.4559610000000005e-05
+        },
+        {
+          "block": 7,
+          "encrypt_mean_s": 1.2857789999999997e-05,
+          "decrypt_mean_s": 1.1992929999999999e-05,
+          "process_cpu_mean_s": 2.4909420000000007e-05
+        },
+        {
+          "block": 8,
+          "encrypt_mean_s": 1.2981489999999997e-05,
+          "decrypt_mean_s": 1.2349389999999998e-05,
+          "process_cpu_mean_s": 2.5476039999999997e-05
+        },
+        {
+          "block": 9,
+          "encrypt_mean_s": 1.2051580000000002e-05,
+          "decrypt_mean_s": 1.146639e-05,
+          "process_cpu_mean_s": 2.362347e-05
+        }
+      ],
+      "observations": 1000
+    },
+    {
+      "payload_bytes": 1024,
+      "wire_bytes": 1052,
+      "overhead_bytes": 28,
+      "encrypt_median_s": 1.2544e-05,
+      "encrypt_p95_s": 1.295815e-05,
+      "decrypt_median_s": 1.1891e-05,
+      "decrypt_p95_s": 1.2300150000000001e-05,
+      "blocks": [
+        {
+          "block": 0,
+          "encrypt_mean_s": 1.260422e-05,
+          "decrypt_mean_s": 1.1997079999999996e-05,
+          "process_cpu_mean_s": 2.473023e-05
+        },
+        {
+          "block": 1,
+          "encrypt_mean_s": 1.2646080000000001e-05,
+          "decrypt_mean_s": 1.192149e-05,
+          "process_cpu_mean_s": 2.4691840000000006e-05
+        },
+        {
+          "block": 2,
+          "encrypt_mean_s": 1.2670520000000001e-05,
+          "decrypt_mean_s": 1.1946170000000002e-05,
+          "process_cpu_mean_s": 2.4693019999999997e-05
+        },
+        {
+          "block": 3,
+          "encrypt_mean_s": 1.256008e-05,
+          "decrypt_mean_s": 1.1903709999999998e-05,
+          "process_cpu_mean_s": 2.4516129999999993e-05
+        },
+        {
+          "block": 4,
+          "encrypt_mean_s": 1.2662630000000003e-05,
+          "decrypt_mean_s": 1.1949579999999999e-05,
+          "process_cpu_mean_s": 2.4680679999999998e-05
+        },
+        {
+          "block": 5,
+          "encrypt_mean_s": 1.2549109999999999e-05,
+          "decrypt_mean_s": 1.1932170000000004e-05,
+          "process_cpu_mean_s": 2.4597100000000002e-05
+        },
+        {
+          "block": 6,
+          "encrypt_mean_s": 1.2614059999999999e-05,
+          "decrypt_mean_s": 1.1946629999999999e-05,
+          "process_cpu_mean_s": 2.4672479999999997e-05
+        },
+        {
+          "block": 7,
+          "encrypt_mean_s": 1.2590140000000001e-05,
+          "decrypt_mean_s": 1.204634e-05,
+          "process_cpu_mean_s": 2.470925e-05
+        },
+        {
+          "block": 8,
+          "encrypt_mean_s": 1.2538000000000001e-05,
+          "decrypt_mean_s": 1.1962939999999996e-05,
+          "process_cpu_mean_s": 2.460013e-05
+        },
+        {
+          "block": 9,
+          "encrypt_mean_s": 1.2581079999999999e-05,
+          "decrypt_mean_s": 1.1981169999999996e-05,
+          "process_cpu_mean_s": 2.4651210000000003e-05
+        }
+      ],
+      "observations": 1000
+    },
+    {
+      "payload_bytes": 4096,
+      "wire_bytes": 4124,
+      "overhead_bytes": 28,
+      "encrypt_median_s": 1.3191e-05,
+      "encrypt_p95_s": 1.3597e-05,
+      "decrypt_median_s": 1.2488e-05,
+      "decrypt_p95_s": 1.28735e-05,
+      "blocks": [
+        {
+          "block": 0,
+          "encrypt_mean_s": 1.3274989999999998e-05,
+          "decrypt_mean_s": 1.249537e-05,
+          "process_cpu_mean_s": 2.589219e-05
+        },
+        {
+          "block": 1,
+          "encrypt_mean_s": 1.3220470000000003e-05,
+          "decrypt_mean_s": 1.2537989999999999e-05,
+          "process_cpu_mean_s": 2.5842749999999996e-05
+        },
+        {
+          "block": 2,
+          "encrypt_mean_s": 1.3257120000000002e-05,
+          "decrypt_mean_s": 1.250283e-05,
+          "process_cpu_mean_s": 2.5835939999999997e-05
+        },
+        {
+          "block": 3,
+          "encrypt_mean_s": 1.330119e-05,
+          "decrypt_mean_s": 1.2594679999999998e-05,
+          "process_cpu_mean_s": 2.597887e-05
+        },
+        {
+          "block": 4,
+          "encrypt_mean_s": 1.3288049999999999e-05,
+          "decrypt_mean_s": 1.2609029999999998e-05,
+          "process_cpu_mean_s": 2.5984710000000003e-05
+        },
+        {
+          "block": 5,
+          "encrypt_mean_s": 1.3252390000000001e-05,
+          "decrypt_mean_s": 1.254347e-05,
+          "process_cpu_mean_s": 2.59148e-05
+        },
+        {
+          "block": 6,
+          "encrypt_mean_s": 1.3243e-05,
+          "decrypt_mean_s": 1.25482e-05,
+          "process_cpu_mean_s": 2.587199e-05
+        },
+        {
+          "block": 7,
+          "encrypt_mean_s": 1.316275e-05,
+          "decrypt_mean_s": 1.251977e-05,
+          "process_cpu_mean_s": 2.5776220000000004e-05
+        },
+        {
+          "block": 8,
+          "encrypt_mean_s": 1.3306149999999998e-05,
+          "decrypt_mean_s": 1.2526970000000002e-05,
+          "process_cpu_mean_s": 2.5914000000000006e-05
+        },
+        {
+          "block": 9,
+          "encrypt_mean_s": 1.3274369999999997e-05,
+          "decrypt_mean_s": 1.247692e-05,
+          "process_cpu_mean_s": 2.58453e-05
+        }
+      ],
+      "observations": 1000
+    },
+    {
+      "payload_bytes": 16384,
+      "wire_bytes": 16412,
+      "overhead_bytes": 28,
+      "encrypt_median_s": 1.6049500000000003e-05,
+      "encrypt_p95_s": 1.705325e-05,
+      "decrypt_median_s": 1.5527e-05,
+      "decrypt_p95_s": 1.644905e-05,
+      "blocks": [
+        {
+          "block": 0,
+          "encrypt_mean_s": 1.6739970000000004e-05,
+          "decrypt_mean_s": 1.6247430000000002e-05,
+          "process_cpu_mean_s": 3.2984250000000005e-05
+        },
+        {
+          "block": 1,
+          "encrypt_mean_s": 1.6692140000000002e-05,
+          "decrypt_mean_s": 1.6055439999999998e-05,
+          "process_cpu_mean_s": 3.283322e-05
+        },
+        {
+          "block": 2,
+          "encrypt_mean_s": 1.680158e-05,
+          "decrypt_mean_s": 1.6178910000000003e-05,
+          "process_cpu_mean_s": 3.3053970000000004e-05
+        },
+        {
+          "block": 3,
+          "encrypt_mean_s": 1.6538610000000002e-05,
+          "decrypt_mean_s": 1.5976560000000003e-05,
+          "process_cpu_mean_s": 3.262381999999999e-05
+        },
+        {
+          "block": 4,
+          "encrypt_mean_s": 1.6100959999999998e-05,
+          "decrypt_mean_s": 1.561799e-05,
+          "process_cpu_mean_s": 3.183414e-05
+        },
+        {
+          "block": 5,
+          "encrypt_mean_s": 1.609813e-05,
+          "decrypt_mean_s": 1.5456069999999997e-05,
+          "process_cpu_mean_s": 3.1588590000000004e-05
+        },
+        {
+          "block": 6,
+          "encrypt_mean_s": 1.603844e-05,
+          "decrypt_mean_s": 1.536685e-05,
+          "process_cpu_mean_s": 3.144183e-05
+        },
+        {
+          "block": 7,
+          "encrypt_mean_s": 1.5852059999999997e-05,
+          "decrypt_mean_s": 1.5369429999999998e-05,
+          "process_cpu_mean_s": 3.1292259999999996e-05
+        },
+        {
+          "block": 8,
+          "encrypt_mean_s": 1.5974180000000002e-05,
+          "decrypt_mean_s": 1.5365509999999998e-05,
+          "process_cpu_mean_s": 3.136563e-05
+        },
+        {
+          "block": 9,
+          "encrypt_mean_s": 1.592367e-05,
+          "decrypt_mean_s": 1.540511e-05,
+          "process_cpu_mean_s": 3.133817000000001e-05
+        }
+      ],
+      "observations": 1000
+    },
+    {
+      "payload_bytes": 25253,
+      "wire_bytes": 25281,
+      "overhead_bytes": 28,
+      "encrypt_median_s": 1.8168e-05,
+      "encrypt_p95_s": 1.86061e-05,
+      "decrypt_median_s": 1.7498e-05,
+      "decrypt_p95_s": 1.78931e-05,
+      "blocks": [
+        {
+          "block": 0,
+          "encrypt_mean_s": 1.829189e-05,
+          "decrypt_mean_s": 1.7707440000000002e-05,
+          "process_cpu_mean_s": 3.5963920000000004e-05
+        },
+        {
+          "block": 1,
+          "encrypt_mean_s": 1.8173320000000002e-05,
+          "decrypt_mean_s": 1.768536e-05,
+          "process_cpu_mean_s": 3.5876640000000004e-05
+        },
+        {
+          "block": 2,
+          "encrypt_mean_s": 1.829234e-05,
+          "decrypt_mean_s": 1.7594210000000002e-05,
+          "process_cpu_mean_s": 3.595391e-05
+        },
+        {
+          "block": 3,
+          "encrypt_mean_s": 1.818832e-05,
+          "decrypt_mean_s": 1.7605080000000004e-05,
+          "process_cpu_mean_s": 3.585685e-05
+        },
+        {
+          "block": 4,
+          "encrypt_mean_s": 1.8181030000000003e-05,
+          "decrypt_mean_s": 1.7526819999999998e-05,
+          "process_cpu_mean_s": 3.578004e-05
+        },
+        {
+          "block": 5,
+          "encrypt_mean_s": 1.819804e-05,
+          "decrypt_mean_s": 1.760422e-05,
+          "process_cpu_mean_s": 3.5868820000000006e-05
+        },
+        {
+          "block": 6,
+          "encrypt_mean_s": 1.8328410000000003e-05,
+          "decrypt_mean_s": 1.7527589999999997e-05,
+          "process_cpu_mean_s": 3.584556e-05
+        },
+        {
+          "block": 7,
+          "encrypt_mean_s": 1.826381e-05,
+          "decrypt_mean_s": 1.752368e-05,
+          "process_cpu_mean_s": 3.583865e-05
+        },
+        {
+          "block": 8,
+          "encrypt_mean_s": 1.8278239999999997e-05,
+          "decrypt_mean_s": 1.7502739999999997e-05,
+          "process_cpu_mean_s": 3.581441e-05
+        },
+        {
+          "block": 9,
+          "encrypt_mean_s": 1.818019e-05,
+          "decrypt_mean_s": 1.751092e-05,
+          "process_cpu_mean_s": 3.578307e-05
+        }
+      ],
+      "observations": 1000
+    },
+    {
+      "payload_bytes": 50326,
+      "wire_bytes": 50354,
+      "overhead_bytes": 28,
+      "encrypt_median_s": 2.4186e-05,
+      "encrypt_p95_s": 2.465015e-05,
+      "decrypt_median_s": 2.34005e-05,
+      "decrypt_p95_s": 2.384515e-05,
+      "blocks": [
+        {
+          "block": 0,
+          "encrypt_mean_s": 2.422992e-05,
+          "decrypt_mean_s": 2.3462260000000005e-05,
+          "process_cpu_mean_s": 4.7786570000000006e-05
+        },
+        {
+          "block": 1,
+          "encrypt_mean_s": 2.4340220000000003e-05,
+          "decrypt_mean_s": 2.3489859999999994e-05,
+          "process_cpu_mean_s": 4.7825089999999996e-05
+        },
+        {
+          "block": 2,
+          "encrypt_mean_s": 2.4260679999999998e-05,
+          "decrypt_mean_s": 2.3556380000000002e-05,
+          "process_cpu_mean_s": 4.785595e-05
+        },
+        {
+          "block": 3,
+          "encrypt_mean_s": 2.432451e-05,
+          "decrypt_mean_s": 2.3447070000000002e-05,
+          "process_cpu_mean_s": 4.7774409999999995e-05
+        },
+        {
+          "block": 4,
+          "encrypt_mean_s": 2.427454000000001e-05,
+          "decrypt_mean_s": 2.3423100000000003e-05,
+          "process_cpu_mean_s": 4.7719340000000005e-05
+        },
+        {
+          "block": 5,
+          "encrypt_mean_s": 2.4293869999999996e-05,
+          "decrypt_mean_s": 2.350321e-05,
+          "process_cpu_mean_s": 4.785236e-05
+        },
+        {
+          "block": 6,
+          "encrypt_mean_s": 2.4322700000000003e-05,
+          "decrypt_mean_s": 2.3518349999999995e-05,
+          "process_cpu_mean_s": 4.789756e-05
+        },
+        {
+          "block": 7,
+          "encrypt_mean_s": 2.4233139999999996e-05,
+          "decrypt_mean_s": 2.348647e-05,
+          "process_cpu_mean_s": 4.778067999999999e-05
+        },
+        {
+          "block": 8,
+          "encrypt_mean_s": 2.4222040000000002e-05,
+          "decrypt_mean_s": 2.3383559999999995e-05,
+          "process_cpu_mean_s": 4.760471999999998e-05
+        },
+        {
+          "block": 9,
+          "encrypt_mean_s": 2.421659e-05,
+          "decrypt_mean_s": 2.3484860000000003e-05,
+          "process_cpu_mean_s": 4.772664999999999e-05
+        }
+      ],
+      "observations": 1000
+    },
+    {
+      "payload_bytes": 100471,
+      "wire_bytes": 100499,
+      "overhead_bytes": 28,
+      "encrypt_median_s": 3.6073e-05,
+      "encrypt_p95_s": 3.81174e-05,
+      "decrypt_median_s": 3.53995e-05,
+      "decrypt_p95_s": 3.74396e-05,
+      "blocks": [
+        {
+          "block": 0,
+          "encrypt_mean_s": 3.618372999999999e-05,
+          "decrypt_mean_s": 3.55472e-05,
+          "process_cpu_mean_s": 7.169753000000001e-05
+        },
+        {
+          "block": 1,
+          "encrypt_mean_s": 3.6890499999999995e-05,
+          "decrypt_mean_s": 3.610531999999999e-05,
+          "process_cpu_mean_s": 7.299589e-05
+        },
+        {
+          "block": 2,
+          "encrypt_mean_s": 3.606157e-05,
+          "decrypt_mean_s": 3.548999e-05,
+          "process_cpu_mean_s": 7.154694000000001e-05
+        },
+        {
+          "block": 3,
+          "encrypt_mean_s": 3.66829e-05,
+          "decrypt_mean_s": 3.6062820000000004e-05,
+          "process_cpu_mean_s": 7.266971000000001e-05
+        },
+        {
+          "block": 4,
+          "encrypt_mean_s": 3.612471e-05,
+          "decrypt_mean_s": 3.5778289999999995e-05,
+          "process_cpu_mean_s": 7.1686e-05
+        },
+        {
+          "block": 5,
+          "encrypt_mean_s": 3.616096999999999e-05,
+          "decrypt_mean_s": 3.554127e-05,
+          "process_cpu_mean_s": 7.172271e-05
+        },
+        {
+          "block": 6,
+          "encrypt_mean_s": 3.602385e-05,
+          "decrypt_mean_s": 3.544241999999999e-05,
+          "process_cpu_mean_s": 7.146901e-05
+        },
+        {
+          "block": 7,
+          "encrypt_mean_s": 3.6245310000000004e-05,
+          "decrypt_mean_s": 3.546877e-05,
+          "process_cpu_mean_s": 7.162517999999999e-05
+        },
+        {
+          "block": 8,
+          "encrypt_mean_s": 3.6254589999999996e-05,
+          "decrypt_mean_s": 3.551533999999999e-05,
+          "process_cpu_mean_s": 7.173579999999999e-05
+        },
+        {
+          "block": 9,
+          "encrypt_mean_s": 3.6196500000000005e-05,
+          "decrypt_mean_s": 3.551062000000001e-05,
+          "process_cpu_mean_s": 7.163163e-05
+        }
+      ],
+      "observations": 1000
+    },
+    {
+      "payload_bytes": 131072,
+      "wire_bytes": 131100,
+      "overhead_bytes": 28,
+      "encrypt_median_s": 4.3326e-05,
+      "encrypt_p95_s": 4.578405e-05,
+      "decrypt_median_s": 4.24375e-05,
+      "decrypt_p95_s": 4.482325e-05,
+      "blocks": [
+        {
+          "block": 0,
+          "encrypt_mean_s": 4.359783e-05,
+          "decrypt_mean_s": 4.256193e-05,
+          "process_cpu_mean_s": 8.600577e-05
+        },
+        {
+          "block": 1,
+          "encrypt_mean_s": 4.341790000000001e-05,
+          "decrypt_mean_s": 4.256079e-05,
+          "process_cpu_mean_s": 8.592562000000002e-05
+        },
+        {
+          "block": 2,
+          "encrypt_mean_s": 4.348111e-05,
+          "decrypt_mean_s": 4.253777e-05,
+          "process_cpu_mean_s": 8.596819e-05
+        },
+        {
+          "block": 3,
+          "encrypt_mean_s": 4.3386789999999995e-05,
+          "decrypt_mean_s": 4.256783e-05,
+          "process_cpu_mean_s": 8.592359000000001e-05
+        },
+        {
+          "block": 4,
+          "encrypt_mean_s": 4.345031999999999e-05,
+          "decrypt_mean_s": 4.256578e-05,
+          "process_cpu_mean_s": 8.594177000000001e-05
+        },
+        {
+          "block": 5,
+          "encrypt_mean_s": 4.343528000000001e-05,
+          "decrypt_mean_s": 4.262749e-05,
+          "process_cpu_mean_s": 8.597271000000002e-05
+        },
+        {
+          "block": 6,
+          "encrypt_mean_s": 4.341585e-05,
+          "decrypt_mean_s": 4.263330000000001e-05,
+          "process_cpu_mean_s": 8.596561999999998e-05
+        },
+        {
+          "block": 7,
+          "encrypt_mean_s": 4.343943999999999e-05,
+          "decrypt_mean_s": 4.258933e-05,
+          "process_cpu_mean_s": 8.591811e-05
+        },
+        {
+          "block": 8,
+          "encrypt_mean_s": 4.3850499999999996e-05,
+          "decrypt_mean_s": 4.314516e-05,
+          "process_cpu_mean_s": 8.695143e-05
+        },
+        {
+          "block": 9,
+          "encrypt_mean_s": 4.4539030000000004e-05,
+          "decrypt_mean_s": 4.356282999999999e-05,
+          "process_cpu_mean_s": 8.805638999999999e-05
+        }
+      ],
+      "observations": 1000
+    },
+    {
+      "payload_bytes": 143626,
+      "wire_bytes": 143654,
+      "overhead_bytes": 28,
+      "encrypt_median_s": 4.6269e-05,
+      "encrypt_p95_s": 4.9002500000000004e-05,
+      "decrypt_median_s": 4.54385e-05,
+      "decrypt_p95_s": 4.828775e-05,
+      "blocks": [
+        {
+          "block": 0,
+          "encrypt_mean_s": 4.876956999999999e-05,
+          "decrypt_mean_s": 4.8250229999999996e-05,
+          "process_cpu_mean_s": 9.687822000000002e-05
+        },
+        {
+          "block": 1,
+          "encrypt_mean_s": 4.8734010000000005e-05,
+          "decrypt_mean_s": 4.819252000000001e-05,
+          "process_cpu_mean_s": 9.681088000000001e-05
+        },
+        {
+          "block": 2,
+          "encrypt_mean_s": 4.627713e-05,
+          "decrypt_mean_s": 4.5398260000000006e-05,
+          "process_cpu_mean_s": 9.161858999999999e-05
+        },
+        {
+          "block": 3,
+          "encrypt_mean_s": 4.6693160000000006e-05,
+          "decrypt_mean_s": 4.582858e-05,
+          "process_cpu_mean_s": 9.241316e-05
+        },
+        {
+          "block": 4,
+          "encrypt_mean_s": 4.630292000000001e-05,
+          "decrypt_mean_s": 4.549823e-05,
+          "process_cpu_mean_s": 9.172072000000002e-05
+        },
+        {
+          "block": 5,
+          "encrypt_mean_s": 4.620687e-05,
+          "decrypt_mean_s": 4.5488050000000006e-05,
+          "process_cpu_mean_s": 9.16355e-05
+        },
+        {
+          "block": 6,
+          "encrypt_mean_s": 4.63449e-05,
+          "decrypt_mean_s": 4.5510389999999996e-05,
+          "process_cpu_mean_s": 9.177731e-05
+        },
+        {
+          "block": 7,
+          "encrypt_mean_s": 4.6345600000000006e-05,
+          "decrypt_mean_s": 4.558091999999999e-05,
+          "process_cpu_mean_s": 9.179391e-05
+        },
+        {
+          "block": 8,
+          "encrypt_mean_s": 4.637172e-05,
+          "decrypt_mean_s": 4.555705e-05,
+          "process_cpu_mean_s": 9.186039e-05
+        },
+        {
+          "block": 9,
+          "encrypt_mean_s": 4.6499289999999996e-05,
+          "decrypt_mean_s": 4.558653000000001e-05,
+          "process_cpu_mean_s": 9.197021999999999e-05
+        }
+      ],
+      "observations": 1000
+    },
+    {
+      "payload_bytes": 200762,
+      "wire_bytes": 200790,
+      "overhead_bytes": 28,
+      "encrypt_median_s": 6.00225e-05,
+      "encrypt_p95_s": 6.335115e-05,
+      "decrypt_median_s": 5.92085e-05,
+      "decrypt_p95_s": 6.2551e-05,
+      "blocks": [
+        {
+          "block": 0,
+          "encrypt_mean_s": 6.0141550000000004e-05,
+          "decrypt_mean_s": 5.9526940000000004e-05,
+          "process_cpu_mean_s": 0.00011950648
+        },
+        {
+          "block": 1,
+          "encrypt_mean_s": 6.0171000000000004e-05,
+          "decrypt_mean_s": 5.950507e-05,
+          "process_cpu_mean_s": 0.00011950325000000001
+        },
+        {
+          "block": 2,
+          "encrypt_mean_s": 6.0080330000000004e-05,
+          "decrypt_mean_s": 5.943433e-05,
+          "process_cpu_mean_s": 0.00011940577000000001
+        },
+        {
+          "block": 3,
+          "encrypt_mean_s": 6.027926e-05,
+          "decrypt_mean_s": 5.926874000000001e-05,
+          "process_cpu_mean_s": 0.00011942939
+        },
+        {
+          "block": 4,
+          "encrypt_mean_s": 6.21326e-05,
+          "decrypt_mean_s": 6.121959000000001e-05,
+          "process_cpu_mean_s": 0.00012317475999999998
+        },
+        {
+          "block": 5,
+          "encrypt_mean_s": 6.018973000000001e-05,
+          "decrypt_mean_s": 5.942144000000001e-05,
+          "process_cpu_mean_s": 0.00011944073999999999
+        },
+        {
+          "block": 6,
+          "encrypt_mean_s": 6.0038179999999996e-05,
+          "decrypt_mean_s": 5.971411000000001e-05,
+          "process_cpu_mean_s": 0.00011957032000000003
+        },
+        {
+          "block": 7,
+          "encrypt_mean_s": 6.023851000000001e-05,
+          "decrypt_mean_s": 5.934629e-05,
+          "process_cpu_mean_s": 0.00011942613
+        },
+        {
+          "block": 8,
+          "encrypt_mean_s": 6.039635e-05,
+          "decrypt_mean_s": 5.917686000000001e-05,
+          "process_cpu_mean_s": 0.0001193407
+        },
+        {
+          "block": 9,
+          "encrypt_mean_s": 5.998382e-05,
+          "decrypt_mean_s": 5.9591609999999994e-05,
+          "process_cpu_mean_s": 0.00011939337999999999
+        }
+      ],
+      "observations": 1000
+    },
+    {
+      "payload_bytes": 287059,
+      "wire_bytes": 287087,
+      "overhead_bytes": 28,
+      "encrypt_median_s": 8.296550000000001e-05,
+      "encrypt_p95_s": 8.741875e-05,
+      "decrypt_median_s": 8.56005e-05,
+      "decrypt_p95_s": 8.991935e-05,
+      "blocks": [
+        {
+          "block": 0,
+          "encrypt_mean_s": 8.422384999999999e-05,
+          "decrypt_mean_s": 8.63341e-05,
+          "process_cpu_mean_s": 0.00017039758000000002
+        },
+        {
+          "block": 1,
+          "encrypt_mean_s": 8.384020000000001e-05,
+          "decrypt_mean_s": 8.614197e-05,
+          "process_cpu_mean_s": 0.00016978747999999997
+        },
+        {
+          "block": 2,
+          "encrypt_mean_s": 8.420807e-05,
+          "decrypt_mean_s": 8.635587e-05,
+          "process_cpu_mean_s": 0.00017022834
+        },
+        {
+          "block": 3,
+          "encrypt_mean_s": 8.407139000000003e-05,
+          "decrypt_mean_s": 8.629335999999998e-05,
+          "process_cpu_mean_s": 0.00017007220999999995
+        },
+        {
+          "block": 4,
+          "encrypt_mean_s": 8.400128000000002e-05,
+          "decrypt_mean_s": 8.638097000000002e-05,
+          "process_cpu_mean_s": 0.00017020720999999997
+        },
+        {
+          "block": 5,
+          "encrypt_mean_s": 8.419607e-05,
+          "decrypt_mean_s": 8.620881e-05,
+          "process_cpu_mean_s": 0.00017015789
+        },
+        {
+          "block": 6,
+          "encrypt_mean_s": 8.55613e-05,
+          "decrypt_mean_s": 8.776258e-05,
+          "process_cpu_mean_s": 0.00017316253
+        },
+        {
+          "block": 7,
+          "encrypt_mean_s": 8.410476999999998e-05,
+          "decrypt_mean_s": 8.621711999999999e-05,
+          "process_cpu_mean_s": 0.00017007773000000002
+        },
+        {
+          "block": 8,
+          "encrypt_mean_s": 8.405209000000001e-05,
+          "decrypt_mean_s": 8.615819000000002e-05,
+          "process_cpu_mean_s": 0.00017006912000000002
+        },
+        {
+          "block": 9,
+          "encrypt_mean_s": 8.387204e-05,
+          "decrypt_mean_s": 8.617868000000001e-05,
+          "process_cpu_mean_s": 0.00016994363
+        }
+      ],
+      "observations": 1000
+    },
+    {
+      "payload_bytes": 573925,
+      "wire_bytes": 573953,
+      "overhead_bytes": 28,
+      "encrypt_median_s": 0.00017564799999999998,
+      "encrypt_p95_s": 0.0001830293,
+      "decrypt_median_s": 0.0001885435,
+      "decrypt_p95_s": 0.00019522164999999998,
+      "blocks": [
+        {
+          "block": 0,
+          "encrypt_mean_s": 0.00017307022,
+          "decrypt_mean_s": 0.00018818442000000004,
+          "process_cpu_mean_s": 0.0003602717500000001
+        },
+        {
+          "block": 1,
+          "encrypt_mean_s": 0.00017756551999999998,
+          "decrypt_mean_s": 0.00019071401,
+          "process_cpu_mean_s": 0.00036755857999999983
+        },
+        {
+          "block": 2,
+          "encrypt_mean_s": 0.00017298843000000002,
+          "decrypt_mean_s": 0.00018814168000000006,
+          "process_cpu_mean_s": 0.0003604602799999999
+        },
+        {
+          "block": 3,
+          "encrypt_mean_s": 0.00017271992000000003,
+          "decrypt_mean_s": 0.00018809799000000003,
+          "process_cpu_mean_s": 0.00036016794000000003
+        },
+        {
+          "block": 4,
+          "encrypt_mean_s": 0.00017719214000000002,
+          "decrypt_mean_s": 0.00019003655999999997,
+          "process_cpu_mean_s": 0.00036655566
+        },
+        {
+          "block": 5,
+          "encrypt_mean_s": 0.00017732826999999996,
+          "decrypt_mean_s": 0.00019073015,
+          "process_cpu_mean_s": 0.0003672881499999999
+        },
+        {
+          "block": 6,
+          "encrypt_mean_s": 0.00017716371999999998,
+          "decrypt_mean_s": 0.00019017538,
+          "process_cpu_mean_s": 0.0003667732300000001
+        },
+        {
+          "block": 7,
+          "encrypt_mean_s": 0.00017706096,
+          "decrypt_mean_s": 0.00019020535000000002,
+          "process_cpu_mean_s": 0.00036646189999999993
+        },
+        {
+          "block": 8,
+          "encrypt_mean_s": 0.00017705419,
+          "decrypt_mean_s": 0.00019006373,
+          "process_cpu_mean_s": 0.00036645699999999994
+        },
+        {
+          "block": 9,
+          "encrypt_mean_s": 0.00017724216000000002,
+          "decrypt_mean_s": 0.00019024686000000001,
+          "process_cpu_mean_s": 0.00036653510000000006
+        }
+      ],
+      "observations": 1000
+    },
+    {
+      "payload_bytes": 802508,
+      "wire_bytes": 802536,
+      "overhead_bytes": 28,
+      "encrypt_median_s": 0.0002464635,
+      "encrypt_p95_s": 0.000257073,
+      "decrypt_median_s": 0.000271924,
+      "decrypt_p95_s": 0.0002825342,
+      "blocks": [
+        {
+          "block": 0,
+          "encrypt_mean_s": 0.00024666712999999997,
+          "decrypt_mean_s": 0.00027300886,
+          "process_cpu_mean_s": 0.00051851635
+        },
+        {
+          "block": 1,
+          "encrypt_mean_s": 0.00024688601999999995,
+          "decrypt_mean_s": 0.00027355069,
+          "process_cpu_mean_s": 0.00051900462
+        },
+        {
+          "block": 2,
+          "encrypt_mean_s": 0.00024635031999999997,
+          "decrypt_mean_s": 0.00027295914,
+          "process_cpu_mean_s": 0.00051803311
+        },
+        {
+          "block": 3,
+          "encrypt_mean_s": 0.00024647797,
+          "decrypt_mean_s": 0.00027257742,
+          "process_cpu_mean_s": 0.00051802492
+        },
+        {
+          "block": 4,
+          "encrypt_mean_s": 0.00024653225,
+          "decrypt_mean_s": 0.00027282813,
+          "process_cpu_mean_s": 0.0005182858800000001
+        },
+        {
+          "block": 5,
+          "encrypt_mean_s": 0.00024748535,
+          "decrypt_mean_s": 0.00027425002,
+          "process_cpu_mean_s": 0.00052042901
+        },
+        {
+          "block": 6,
+          "encrypt_mean_s": 0.00024655044000000003,
+          "decrypt_mean_s": 0.00027268126999999994,
+          "process_cpu_mean_s": 0.00051804607
+        },
+        {
+          "block": 7,
+          "encrypt_mean_s": 0.00024611399,
+          "decrypt_mean_s": 0.00027313841,
+          "process_cpu_mean_s": 0.0005181207199999999
+        },
+        {
+          "block": 8,
+          "encrypt_mean_s": 0.00025122867,
+          "decrypt_mean_s": 0.00027741720000000003,
+          "process_cpu_mean_s": 0.00052739467
+        },
+        {
+          "block": 9,
+          "encrypt_mean_s": 0.00024912044,
+          "decrypt_mean_s": 0.00027609231000000003,
+          "process_cpu_mean_s": 0.00052393786
+        }
+      ],
+      "observations": 1000
+    },
+    {
+      "payload_bytes": 1147658,
+      "wire_bytes": 1147686,
+      "overhead_bytes": 28,
+      "encrypt_median_s": 0.0004049255,
+      "encrypt_p95_s": 0.0004199991,
+      "decrypt_median_s": 0.000410277,
+      "decrypt_p95_s": 0.00044272079999999996,
+      "blocks": [
+        {
+          "block": 0,
+          "encrypt_mean_s": 0.00040640444999999996,
+          "decrypt_mean_s": 0.00041706667999999995,
+          "process_cpu_mean_s": 0.0008210885600000001
+        },
+        {
+          "block": 1,
+          "encrypt_mean_s": 0.00040664193000000004,
+          "decrypt_mean_s": 0.00041698964000000003,
+          "process_cpu_mean_s": 0.00082118225
+        },
+        {
+          "block": 2,
+          "encrypt_mean_s": 0.00040685068999999995,
+          "decrypt_mean_s": 0.00041693246,
+          "process_cpu_mean_s": 0.0008217677700000001
+        },
+        {
+          "block": 3,
+          "encrypt_mean_s": 0.00040635905,
+          "decrypt_mean_s": 0.00041663178,
+          "process_cpu_mean_s": 0.0008206679500000001
+        },
+        {
+          "block": 4,
+          "encrypt_mean_s": 0.00040767124999999994,
+          "decrypt_mean_s": 0.00041747571,
+          "process_cpu_mean_s": 0.0008228099599999999
+        },
+        {
+          "block": 5,
+          "encrypt_mean_s": 0.0004069131199999999,
+          "decrypt_mean_s": 0.00041722339000000005,
+          "process_cpu_mean_s": 0.0008218552800000001
+        },
+        {
+          "block": 6,
+          "encrypt_mean_s": 0.00041106673999999994,
+          "decrypt_mean_s": 0.00042199431000000014,
+          "process_cpu_mean_s": 0.00083056699
+        },
+        {
+          "block": 7,
+          "encrypt_mean_s": 0.00040651719999999997,
+          "decrypt_mean_s": 0.00041671610000000006,
+          "process_cpu_mean_s": 0.00082121768
+        },
+        {
+          "block": 8,
+          "encrypt_mean_s": 0.00040705965999999994,
+          "decrypt_mean_s": 0.00041726724,
+          "process_cpu_mean_s": 0.0008221681800000001
+        },
+        {
+          "block": 9,
+          "encrypt_mean_s": 0.00040658936,
+          "decrypt_mean_s": 0.00041707854000000004,
+          "process_cpu_mean_s": 0.0008214123400000003
+        }
+      ],
+      "observations": 1000
+    },
+    {
+      "payload_bytes": 4590056,
+      "wire_bytes": 4590084,
+      "overhead_bytes": 28,
+      "encrypt_median_s": 0.0017765475,
+      "encrypt_p95_s": 0.00183924515,
+      "decrypt_median_s": 0.001786843,
+      "decrypt_p95_s": 0.00184984685,
+      "blocks": [
+        {
+          "block": 0,
+          "encrypt_mean_s": 0.0017938857399999997,
+          "decrypt_mean_s": 0.0018058776100000004,
+          "process_cpu_mean_s": 0.0035868196099999995
+        },
+        {
+          "block": 1,
+          "encrypt_mean_s": 0.0017753661499999998,
+          "decrypt_mean_s": 0.0017859240500000002,
+          "process_cpu_mean_s": 0.00354929614
+        },
+        {
+          "block": 2,
+          "encrypt_mean_s": 0.00178552134,
+          "decrypt_mean_s": 0.0017951010799999998,
+          "process_cpu_mean_s": 0.0035682713600000003
+        },
+        {
+          "block": 3,
+          "encrypt_mean_s": 0.0017873801799999998,
+          "decrypt_mean_s": 0.0017979635700000002,
+          "process_cpu_mean_s": 0.0035732751299999994
+        },
+        {
+          "block": 4,
+          "encrypt_mean_s": 0.0017828180000000002,
+          "decrypt_mean_s": 0.0017974537400000002,
+          "process_cpu_mean_s": 0.00356931563
+        },
+        {
+          "block": 5,
+          "encrypt_mean_s": 0.0017778046500000002,
+          "decrypt_mean_s": 0.00179254354,
+          "process_cpu_mean_s": 0.0035597073700000003
+        },
+        {
+          "block": 6,
+          "encrypt_mean_s": 0.00177722836,
+          "decrypt_mean_s": 0.0017877163800000002,
+          "process_cpu_mean_s": 0.00355442951
+        },
+        {
+          "block": 7,
+          "encrypt_mean_s": 0.00178125486,
+          "decrypt_mean_s": 0.0017926691899999999,
+          "process_cpu_mean_s": 0.0035635979999999994
+        },
+        {
+          "block": 8,
+          "encrypt_mean_s": 0.0017788883999999999,
+          "decrypt_mean_s": 0.00178899084,
+          "process_cpu_mean_s": 0.00355658075
+        },
+        {
+          "block": 9,
+          "encrypt_mean_s": 0.0017922577399999999,
+          "decrypt_mean_s": 0.00180140727,
+          "process_cpu_mean_s": 0.0035817177799999994
+        }
+      ],
+      "observations": 1000
+    }
+  ],
+  "legitimate_acceptances": 1000,
+  "tamper_rejections": 1000,
+  "replay_rejections": 1000,
+  "tests_per_attack": 1000,
+  "energy_measurement": "not measured; crypto energy excluded from modeled client training-plus-Tx ledger"
+}

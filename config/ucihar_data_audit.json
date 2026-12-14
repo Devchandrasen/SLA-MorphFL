@@ -1,0 +1,147 @@
+{
+  "source_url": "https://archive.ics.uci.edu/static/public/240/human+activity+recognition+using+smartphones.zip",
+  "doi": "10.24432/C54S4K",
+  "archive_sha256": "c00b803081a5c797cd5e4b83700a9810b38d53d9d84e01917e090e1fdbc81031",
+  "windows": 10299,
+  "channels": 3,
+  "window_length": 128,
+  "channel_names": [
+    "total_acc_x",
+    "total_acc_y",
+    "total_acc_z"
+  ],
+  "classes": [
+    "Walking",
+    "Upstairs",
+    "Downstairs",
+    "Sitting",
+    "Standing",
+    "Lying"
+  ],
+  "subjects": 30,
+  "split_subjects": {
+    "train": [
+      1,
+      5,
+      6,
+      7,
+      8,
+      11,
+      14,
+      16,
+      17,
+      19,
+      21,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "validation": [
+      3,
+      15,
+      22,
+      23,
+      25
+    ],
+    "test": [
+      2,
+      4,
+      9,
+      10,
+      12,
+      13,
+      18,
+      20,
+      24
+    ]
+  },
+  "mean": [
+    0.8036814990925185,
+    0.021642594832948274,
+    0.07680077223916552
+  ],
+  "std": [
+    0.4162079679048232,
+    0.38790816997751565,
+    0.36619308980758086
+  ],
+  "split_counts": {
+    "train": {
+      "windows": 5581,
+      "class_counts": [
+        935,
+        808,
+        747,
+        980,
+        1055,
+        1056
+      ]
+    },
+    "validation": {
+      "windows": 1771,
+      "class_counts": [
+        291,
+        265,
+        239,
+        306,
+        319,
+        351
+      ]
+    },
+    "test": {
+      "windows": 2947,
+      "class_counts": [
+        496,
+        471,
+        420,
+        491,
+        532,
+        537
+      ]
+    }
+  },
+  "test_access_policy": "Official test subjects retained. All v8 hyperparameters selected only on validation subjects before final evaluation.",
+  "virtual_clients": 600,
+  "minimum_training_windows": 5,
+  "prepared_sha256": {
+    "ucihar_x.npy": "e55191f1add05ba760538f98348cd2bebfd8c2b49e1cc02876005406d7945db4",
+    "ucihar_y.npy": "f7db9fc02c8d4389f9e995ee3988ee17c1cfc7b158164d6b623866195c505c84",
+    "ucihar_subjects.npy": "1c25c3366372fc6a2a4b5632186b344e750b4854b50f5d2db0dc412ee597c1c3"
+  },
+  "split_sha256": {
+    "ucihar_split_24.json": "77721be0501ebb27e32f211528bbd42f2bdb36a3dab8b9b93cff78a9f7eab713",
+    "ucihar_split_25.json": "894493a64e848b80cddce73d75b79c7bb7da7f990144b68e4d1aa67fe1db72c7",
+    "ucihar_split_40_alpha0p1.json": "65ee34f4c1032aa6e858a4034443ce0d14c733e4b5c831bfe910c059d2e980ab",
+    "ucihar_split_40.json": "819a342f485fb1c1e7a3c75e3aeebf659ca4181b941efd7bc50be659265fc45f",
+    "ucihar_split_40_alpha1p0.json": "bbd4e7e0f03aa7b62bc40e2bebbdfaf297dc175050e5edc78baa349537ffddfc",
+    "ucihar_split_41_alpha0p1.json": "14af3f037b9371deacc8daddb7cfa0131e8a6901233ce479ecd19e7b7ceb4511",
+    "ucihar_split_41.json": "ef0da4a31d21b9f895c6b8c9be9e8ddfc66cf1ea1d550a169896e1aab19bab9d",
+    "ucihar_split_41_alpha1p0.json": "746f4772711f015c76e75fd49044ca9fc5563098bf8f84242b2ecb32a91fb2c9",
+    "ucihar_split_42_alpha0p1.json": "6f6ccf7d42f61aa57a44c203c061f742432b7edf23be792abcee98df34aa0e4e",
+    "ucihar_split_42.json": "b355f72ad624b2263d863788479ec3929777992ccae6fc3377e384f762db8fb3",
+    "ucihar_split_42_alpha1p0.json": "9949dad342f15e83215f98d4953f65e87ba634d3f5ac0a845f8923e9bd832f06",
+    "ucihar_split_43_alpha0p1.json": "00d20e3db3bef7e948beeca212a63d607f7c6d6512ee4f9f4a9314401142b038",
+    "ucihar_split_43.json": "af535b0280b979aea666b5532be5b0d4cf47a0cd0c1fc36e5c218ed8b86cc288",
+    "ucihar_split_43_alpha1p0.json": "b0eb82582783aee6dd062230376be44bbbd0efc9098aa0850285d704c00d8b54",
+    "ucihar_split_44_alpha0p1.json": "d5fd3a0223d25acecec7275979e8d669be1eb3523595cfa4559ca84fcae02aee",
+    "ucihar_split_44.json": "c425cab4588a1eb44ad0e4dd252f15d1e49d3844443f7559433e556d02458007",
+    "ucihar_split_44_alpha1p0.json": "4a5be403cde4b5eef1ccb35b01adf958aff809b9b44031ac8c3f6a2715391a95",
+    "ucihar_split_45_alpha0p1.json": "bd293d64c65f6b869a7fdfb3684665b47a121d5c63d67d1bcb53350aaf2acf1c",
+    "ucihar_split_45.json": "3e451246ff3d3758610a0f928e01e01d7c943142702e2892f34c5b91796cc747",
+    "ucihar_split_45_alpha1p0.json": "9306af1030aa156c1de1522f085ab6fd9f54f3e3df46ec10b4cedb121ebdfafe",
+    "ucihar_split_46_alpha0p1.json": "37fc2ce8308e4b4f67b46b171b56f9d97f4270ad26735347fcac85928f43c545",
+    "ucihar_split_46.json": "a87d80e31011852009656fb308253e80316aac8dc31d0185ecf16f61483b5ec2",
+    "ucihar_split_46_alpha1p0.json": "7bbc82bfe0e46bfa5619a831d7d287190970eb3c50d32415fd2322a4ac73b3ce",
+    "ucihar_split_47_alpha0p1.json": "a47da61317c5da181e315f2119451f5dd7b9bb1849fe17737dc684ec3ec6c86d",
+    "ucihar_split_47.json": "2be4d8745e3d74e506d0cd052993235373493b6fa013cbf2efdd21a57cb70014",
+    "ucihar_split_47_alpha1p0.json": "354251f5faba7d3dbc86e110b55439a0bb2adb8b7ddc6c64b2ed9f39341636f1",
+    "ucihar_split_48_alpha0p1.json": "959300522f7c75ffd01944e944739023060d7540e199987f1659a57ebe8b8d34",
+    "ucihar_split_48.json": "fcf72c015f7e6f67f5dbdd12e45e5f51cbf866fd59790fbdca2db2464e283e71",
+    "ucihar_split_48_alpha1p0.json": "dd2355fbb7f2e3bbb53795739bb3cd8a9ca2127ce971450b3ef13f38fd055ef1",
+    "ucihar_split_49_alpha0p1.json": "44a1397986c922def1b73290c08a1d3b5aeb305335bb9182f52c63c043fb9e0d",
+    "ucihar_split_49.json": "4a73e91c28a1b82ab7e092975913054809381719fe7a18dc7189d23e9a061a5a",
+    "ucihar_split_49_alpha1p0.json": "6109c46fa2937a8fa12bbb72a66c46c83903abe9130f7522b8c3ebf0056f1959"
+  }
+}

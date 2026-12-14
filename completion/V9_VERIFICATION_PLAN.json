@@ -1,0 +1,18 @@
+{
+  "registered_date": "2026-11-03",
+  "before_final_results": true,
+  "all_case_checks": "All 336 validation and 640 final cases, configurations, source and split identities, complete round ledgers, complete event ledgers, energy reconstruction, class membership, final checkpoint finiteness and confusion matrices.",
+  "fresh_evaluation": {
+    "count": 36,
+    "datasets": ["cifar", "wisdm", "ucihar"],
+    "methods": ["coverage", "targetmatch", "nocoverage", "fedacg_qr", "fedcbs_acg_qr", "fedavg_qr"],
+    "seeds": [60, 69],
+    "energy": 24,
+    "target_mix": 0.5,
+    "energy_completion": true,
+    "checkpoint": 120,
+    "criteria": "Exact confusion matrix equality and loss difference at most 1e-5 using the same declared evaluation arithmetic."
+  },
+  "publication": "Require complete registered analyses and checkpoint checks before rendering results. Compile both PDFs, regenerate both from a clean evidence archive and compare PDF text and every page raster. Visually inspect every final page before delivery.",
+  "previous_study": "Preserve all v8 sources and results. Do not pool old and new seed blocks as independent population evidence."
+}

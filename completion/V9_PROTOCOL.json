@@ -1,0 +1,82 @@
+{
+  "protocol_version": 9,
+  "registered_date": "2026-11-03",
+  "reason": "Authorised follow-up after observing v8. Assess a simpler target criterion and repair a resource-blind fallback. No claim of prospective registration for the completed v8 study.",
+  "source_sha256": "c8759c9629d7884ae2a82d9a3a0df0f258bd9575bc64582bddb678a0d6676aaa",
+  "new_test_population": false,
+  "new_training_seeds": [
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69
+  ],
+  "validation_seeds": [
+    26,
+    27
+  ],
+  "methods": [
+    "coverage",
+    "targetmatch",
+    "nocoverage",
+    "fedacg_qr",
+    "fedcbs_acg_qr",
+    "fedavg_qr"
+  ],
+  "learning_rates": [
+    0.01,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "coverage_strengths": {
+    "cifar": [
+      0.25,
+      0.5,
+      1.0
+    ],
+    "wisdm": [
+      0.125,
+      0.2,
+      0.25,
+      0.375,
+      0.5,
+      0.75,
+      1.0,
+      1.5,
+      2.0
+    ],
+    "ucihar": [
+      0.25,
+      0.5,
+      1.0
+    ]
+  },
+  "primary_target_mix": 0.5,
+  "sensitivity_target_mixes": [
+    0.0,
+    1.0
+  ],
+  "rounds": 120,
+  "data_roles": "Unchanged v8 training, validation and test populations. Fresh training partitions within the same training population.",
+  "target_matching": "Q(S)=1-0.5*||mean_i p_i-target||_2^2. Greedy marginal increments are divided by maximum absolute increment. Replace only the log coverage criterion, retain the same utility and resource terms. This is a direct comparator, not a reproduction of On-Demand FL.",
+  "energy_completion": "After the ordinary prefix and bounded link-only recovery both fail, solve the minimum predicted-energy K_min matching using one-bit links that meet the target with the full-capacity mean queue. Test that matching through the unchanged admission and precision checks. Apply the same guard to every synchronous method.",
+  "validation_selection": "For every method rank finite two-seed candidates by mean final validation macro F1, then the minimum class F1, then lower learning rate and lower coverage coefficient. No test result or test class gate enters selection.",
+  "design": "Complete seed blocks. Within every dataset and validation/final seed, randomise case execution order with seed 20261103. Pair initialisation, partition, epoch and network draws by training seed. Hardware and elapsed time are nuisance variables, not independent replicates.",
+  "final_design": "Six methods, three datasets, energies 12 and 24 J, ten final seeds. CIFAR adds 10 and 16 J. A matched guard-off proposed control uses the same selected parameters at all four CIFAR energies. Two criterion rules add target mix zero and one at nominal 24 J with fixed selected hyperparameters.",
+  "planned_validation_runs": 336,
+  "planned_final_runs": 640,
+  "unit_of_inference": "Stochastic training seed conditional on the reused test population. Ten seed blocks do not add people or independent test observations.",
+  "replication_rationale": "Ten complete paired blocks, consistent with the preceding emulator study and a bounded compute budget. Report confidence intervals without claiming adequate power for small effects or population-level superiority.",
+  "primary_learning_family": "Nine paired macro F1 contrasts at 24 J. Proposed versus targetmatch, nocoverage and FedCBS ACG on each dataset. Exact two-sided sign permutation under sign symmetry, Holm family correction at 0.05, and 20000 paired seed bootstrap samples for pointwise 95% intervals.",
+  "primary_service_family": "Four CIFAR joint-compliance contrasts, guard on minus guard off, at 10,12,16,24 J. Exact paired sign permutation and a separate Holm correction. Bootstrap intervals condition on ten seed trajectories, not individual windows.",
+  "descriptive": "All class scores, balanced accuracy, traffic, modelled energy, work, participation, target mix sensitivity and other method contrasts have descriptive intervals. No equivalence claims from nonsignificance.",
+  "stopping": "Execute the fixed manifest. No performance-based stopping or grid expansion. Infrastructure retries keep the case and source unchanged. Scientific failures stay in the evidence and cannot silently disappear.",
+  "provenance": "Preserve v8. Use a separate versioned source hash, raw checkpoints, complete event logs and validation records. Freeze selected parameters before creating final manifests.",
+  "accountable_authors": "Named manuscript authors retain scientific and submission accountability. This protocol and implementation are Codex assisted."
+}

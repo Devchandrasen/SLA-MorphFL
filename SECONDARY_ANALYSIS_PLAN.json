@@ -1,0 +1,86 @@
+{
+  "created_utc": "2026-10-29T07:26:52.159736+00:00",
+  "status": "fixed_before_secondary_calculation",
+  "timing": "Exploratory plan written after the primary results and reviewer style assessment were available. This is not prospective registration of the training study.",
+  "frozen_source_sha256": "3b95d98e872c58d06a2f31c66c24494f228ba15b06f8cc5bd705e37f91ab69b8",
+  "records_sha256": "d178320d782db5e1cc3b3689c5ccd226693da3d3346c0505284cab82f1a5d60c",
+  "seeds": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+  ],
+  "datasets": [
+    "cifar",
+    "wisdm"
+  ],
+  "controls": [
+    "random",
+    "fixed1"
+  ],
+  "paired_metrics": {
+    "final_macro_f1": 100,
+    "bytes_total": 1e-06,
+    "energy_mean": 1,
+    "processed_training_examples": 0.001,
+    "minimum_class_f1": 100,
+    "balanced_accuracy": 100,
+    "joint_compliance": 100
+  },
+  "class_metrics": "All WISDM class F1 differences for the same two controls",
+  "bootstrap": {
+    "resamples": 20000,
+    "quantiles": [
+      0.025,
+      0.975
+    ],
+    "unit": "paired training seed",
+    "intervals": "pointwise descriptive",
+    "p_values": false
+  },
+  "participation": {
+    "primary_methods": [
+      "coverage",
+      "nocoverage",
+      "fedcbs_acg_qr",
+      "fedacg_qr"
+    ],
+    "system_methods": [
+      "random",
+      "fixed1"
+    ],
+    "datasets": [
+      "cifar",
+      "wisdm",
+      "ucihar"
+    ],
+    "metrics": [
+      "never_selected",
+      "active_clients",
+      "median_count",
+      "p90_count",
+      "maximum_count",
+      "selection_jain",
+      "mean_longest_gap",
+      "p90_longest_gap"
+    ],
+    "gap": "Longest consecutive nonparticipation interval including the start and end of the 120 windows. A never selected client has a gap of 120."
+  },
+  "controller_diagnostics": "Summarise recorded recovery usage and primary queue trajectories. These are not controlled causal estimates of queue or recovery benefit.",
+  "unchanged": [
+    "2100 final cases",
+    "168 validation cases",
+    "13 training files",
+    "selected parameters",
+    "test populations",
+    "primary statistical families"
+  ],
+  "new_training": false,
+  "new_independent_test_population": false
+}

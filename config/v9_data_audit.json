@@ -1,0 +1,82 @@
+{
+  "protocol_date": "2026-11-03",
+  "validation_seeds": [
+    26,
+    27
+  ],
+  "final_seeds": [
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69
+  ],
+  "new_test_population": false,
+  "roles": {
+    "cifar": {
+      "source_split_sha256": "663b88aac3a9b161078e5040a6cc5f6e3c436483467d131c4bf37395aff3ca54",
+      "training_pool": 45000,
+      "validation_count": 5000,
+      "test_count": 10000,
+      "population_is_new": false
+    },
+    "wisdm": {
+      "source_split_sha256": "f9d9a920bc6a21a6e27bf164cd8af73207077dd400c2ff505e3648b834f724c3",
+      "training_pool": 10199,
+      "validation_count": 3231,
+      "test_count": 2616,
+      "population_is_new": false
+    },
+    "ucihar": {
+      "source_split_sha256": "819a342f485fb1c1e7a3c75e3aeebf659ca4181b941efd7bc50be659265fc45f",
+      "training_pool": 5581,
+      "validation_count": 1771,
+      "test_count": 2947,
+      "population_is_new": false
+    }
+  },
+  "split_sha256": {
+    "cifar_split_26.json": "a5b5c72d9c6f6089f9ce0b311f93f05ec5c0f1d480fa7b4d614b463f742cf7dd",
+    "cifar_split_27.json": "fec4660c749426fb8d1cd446eca4838c67869d6bf25db3d01d3977df52b55827",
+    "cifar_split_60.json": "311467b12226f7f1ff7b84f149d7982f263ea19f3385459b73b1e4fc7de6d1ec",
+    "cifar_split_61.json": "2efdb7e7e304a7debd6154327b21f6d944020fce933d1deb43f4b0587b7f5cd9",
+    "cifar_split_62.json": "be080fcea5d5048bdc58ab0a697f78cf5524ab2b31724e4eb820e9b1a0ac15d4",
+    "cifar_split_63.json": "06a30b197496d1f297fcd457e364cc0986640d823b4b39301dd70ccb0a5ab26c",
+    "cifar_split_64.json": "350c00939c790ecc28188053ad46a54ea4387cdb3bd942c764732cbb1620df17",
+    "cifar_split_65.json": "73bc8fe8ae5f5151e11026f46bd300895b45e9133e00635e0e86dd1edc59d3c6",
+    "cifar_split_66.json": "2f7f7050779eedbb92add142b67330d56dad6b55b089da818014dfc0f43985da",
+    "cifar_split_67.json": "8be5c29702f7e07b1ded8daf562dbad83100602fb29331de1d67c87c0a064548",
+    "cifar_split_68.json": "4d6e7d270462625e62f78721fb9815d15088a1643d96f083291ae60d48ad9178",
+    "cifar_split_69.json": "acc222746b0a992b713e1dc55466aa6d96ad646346beccb185cb6b646dc27e7c",
+    "wisdm_split_26.json": "bad411c95adf5c7696ec9b8919b94a208d9097976207108d33bc9cd5fdacfb06",
+    "wisdm_split_27.json": "c9be37fb0c18194e7f35a1385d94bd697577957822c9d1775441d74c6cf072c9",
+    "wisdm_split_60.json": "829b8ff735263402e20f73c849dd06612a57fb2fb671323a2406b54954002c5b",
+    "wisdm_split_61.json": "35807e155d7c7d8e3d39ced902eadd2b6fcf54ea36945f31087aeb8bfcfc8c9a",
+    "wisdm_split_62.json": "d41fe1156d4ae556fdd64c7f865f88efa4a89c51616bd162a921507dd841cdf4",
+    "wisdm_split_63.json": "a24488f435fb20b70cdd9df3f9f675dc3bd9c4537f7538e86e1630397be401ea",
+    "wisdm_split_64.json": "c442c01e3f947d272f4a2ee02b72d87a5ba293442bde8a16e5a9590b5cf36c85",
+    "wisdm_split_65.json": "7d246545d9329af87f2041bd9680826acf2662ad60eeea94e68463f56aa701e5",
+    "wisdm_split_66.json": "cd39fd2eb9fbfc55144b1ddd7cc50537f494c352869300eadebdb9a922f83dc9",
+    "wisdm_split_67.json": "be74435e293c2942109559d364a8f71601c755cd06611252767dde2e86b866c4",
+    "wisdm_split_68.json": "7386ed9d98633db72ef6f0ebe667e0b6623f16e5be743813a2b576501367dee7",
+    "wisdm_split_69.json": "bf4611b04cdf08f8d9fc73e467787bf5010c4e649aa52cfa8aa3ea19bd8df43d",
+    "ucihar_split_26.json": "f148098ad0eb1a79d9104db1582a20f4f4066470baba16eea695de66e0fda251",
+    "ucihar_split_27.json": "ee5fcca1bfa7f0633fcbd00517ade0b72dcd8a66e56ebc84d70f3fe417d4fa81",
+    "ucihar_split_60.json": "5e091fc070bb4f8719ff1c7b608062e39fac5d462c4936c23939c4ecff95f90c",
+    "ucihar_split_61.json": "96e00b6495841418fe427c36d5eb98a6bc5116c1d25319b40bf90b10202a28a7",
+    "ucihar_split_62.json": "763b10810b3c5cc2b66805c16c7ca3f4ba6b937f980c737d989bc81d926294e6",
+    "ucihar_split_63.json": "337d26195a2ccc7934289779fa5a462fb1af6dfbf424188dc497818dca35b1da",
+    "ucihar_split_64.json": "81be0a77f36db1e84722fdf9837ceadcaa7767b1c124dcd17961e2c2927c3247",
+    "ucihar_split_65.json": "c2eafcc0cf1286bd7beb001e3c9bacfc94209fd0f02f25e78bfcfb361691a1cd",
+    "ucihar_split_66.json": "68684488b463d36d4853580ab45f54d874162cfb08a9642475ff9fd11772dad3",
+    "ucihar_split_67.json": "b62176cd27121c4668965781feebe2699d21d6e8c807b64e58adc44c90b435b9",
+    "ucihar_split_68.json": "40cd4f300e3399fb2c68462670e62080eb851c7e879f812ed797acf5f75d3fc9",
+    "ucihar_split_69.json": "76d73e1c60f801ea8fb8546fc82f17adc0694a159e1e533bed74e2076b10a26b"
+  },
+  "explanation": "New training partitions and stochastic seeds. The already evaluated subject and image test populations are reused, so this is not independent population validation."
+}
