@@ -1,0 +1,10 @@
+#!/bin/bash
+#PBS -N sla_stress
+#PBS -q workq
+#PBS -l select=1:ncpus=2:mem=12gb
+#PBS -l walltime=02:00:00
+#PBS -j oe
+set -eu
+cd "$PBS_O_WORKDIR"
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+python3 -u scheduler.py > logs/stress.log 2>&1

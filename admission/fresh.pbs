@@ -1,0 +1,14 @@
+#!/bin/bash
+#PBS -N sla_fresh
+#PBS -q gpu
+#PBS -l select=1:ncpus=4:mem=16gb:ngpus=1
+#PBS -l walltime=01:00:00
+#PBS -j oe
+set -e
+cd "$PBS_O_WORKDIR"
+export OMP_NUM_THREADS=4 MKL_NUM_THREADS=4 OPENBLAS_NUM_THREADS=1
+export PYTHONPATH="$PBS_O_WORKDIR/tool_runtime${PYTHONPATH:+:$PYTHONPATH}"
+export CUBLAS_WORKSPACE_CONFIG=:4096:8
+export CUDA_VISIBLE_DEVICES=$(python3 gpu_device.py)
+trap 'python3 -c "import json,os; from pathlib import Path; p=Path(\"gpu_binding_\"+os.environ[\"PBS_JOBID\"]+\".json\"); d=json.loads(p.read_text()); c=d.get(\"claim\"); q=Path(c) if c else None; (q/\"owner.json\").unlink() if q else None; q.rmdir() if q else None"' EXIT
+python3 -u fresh.py

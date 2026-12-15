@@ -1,13 +1,14 @@
 # SLA-MorphFL
 
-Code for hierarchical federated learning with class coverage, target matching and admission under communication and modelled energy limits. Version `v9.0.0` keeps the two experiments separate.
+Code for hierarchical federated learning with class coverage, target matching and admission under communication and modelled energy limits. Version `v10.0.0` adds a separate controlled test of client admission, assignment and waiting time. The previous release remains at `v9.0.0`.
 
 | Experiment | Location | Validation runs | Final runs |
 | --- | --- | ---: | ---: |
 | Ranked prefixes and link recovery | Repository root | 168 | 2,100 |
 | Energy completion and quadratic target matching | `completion/` | 336 | 640 |
+| Admission rules, congestion and age weighting | `admission/` | 0 | 100 |
 
-Both experiments use CIFAR 10, WISDM and UCI HAR. They share test populations. A seed identifies a training trajectory, not an independent group of people. Each experiment has its own controller, manifests and source checks. Keep the directory layout intact because the completion checks read the original controller.
+The experiments use CIFAR 10, WISDM and UCI HAR. They share test populations. A seed identifies a training trajectory, not an independent group of people. Each experiment has its own controller, manifests and source checks. Keep the directory layout intact because the completion checks read the original controller.
 
 ## Quick checks
 
@@ -71,7 +72,28 @@ python completion/verify_v9_checkpoints.py
 
 Validation selection writes `selected_protocol.json` and `completion/v9_selected_protocol.json`. The final manifests already contain the original selected settings. Check any difference in selection before interpreting a new run. Timing measurements can vary with hardware. The separate secondary analysis is tied to the original record hashes and participation histories.
 
+### Admission rules and capacity tests
+
+Run the following from the repository root. The first command checks the added source and the 100 case identities without data. The remaining commands require the prepared data from the earlier step. The worker trains the models. The last three commands use its checkpoints or event records. Run on Linux with a CUDA GPU for training and fresh inference.
+
+    python admission/check_design.py
+    python admission/prepare.py
+    python admission/scheduler.py
+    python admission/stress_summary.py
+    python admission/worker.py --identity local
+    python admission/audit.py
+    python admission/fresh.py
+    python admission/replay.py
+
+The assignment simulation uses 1,440 graphs. The four budget checks on a graph reuse its assignment. The stress results are distinct from training. Run the worker on the same GPU family to compare deterministic checkpoint predictions. A single worker may take several hours. The separate decision replay checks alternative choices on the recorded histories of the new runs. Create the logs directory inside admission before using the PBS examples. The PBS examples retain the experimental allocation settings and require compatible site configuration. The Python entry points can run independently of PBS.
+
+Run python admission/summarise.py after the completion and admission experiments to compare against the 50 corresponding reference runs. This requires both sets of result folders and the 20 fresh checks. All 100 additional runs are exploratory. The parent learning settings and data roles are unchanged.
+
 ## Verify saved outcomes without training
+
+For the combined numerical resource, extract the ZIP to a separate empty directory and run python verify_resource.py from that directory. It contains the recorded inputs, summaries, checksums and an independent numerical check. Use the instructions below only with the original v9 archive.
+
+### Archived v9 inputs and outcomes
 
 The repository contains code and configuration files. Raw data, output archives, checkpoints and logs are stored separately. If the companion evidence archive is available locally, pass its path directly. Keep it outside the checkout.
 

@@ -1,0 +1,25 @@
+#!/bin/bash
+#PBS -N sla_admit
+#PBS -q gpu
+#PBS -l select=1:ncpus=8:mem=40gb:ngpus=2
+#PBS -l walltime=06:00:00
+#PBS -j oe
+set -eu
+cd "$PBS_O_WORKDIR"
+export PATH=/opt/pbs/bin:$PATH
+export OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1
+export CUBLAS_WORKSPACE_CONFIG=:4096:8 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
+export SLA_GPU_MEMORY_FRACTION=0.055 SLA_MANIFEST=manifest.json
+python3 -u validate.py
+devices=$(python3 gpu_devices_v9.py)
+trap 'python3 release.py' EXIT
+pids=(); index=0
+for device in ${devices//,/ }; do
+ for worker in 0 1; do
+  CUDA_VISIBLE_DEVICES="$device" python3 -u worker.py --identity "a-$PBS_JOBID-$index" --stagger "$worker" > "logs/worker_$PBS_JOBID-$index.log" 2>&1 &
+  pids+=("$!");index=$((index+1))
+ done
+done
+status=0
+for pid in "${pids[@]}"; do wait "$pid" || status=1; done
+exit "$status"
